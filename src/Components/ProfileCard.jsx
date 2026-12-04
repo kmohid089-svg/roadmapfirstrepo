@@ -1,4 +1,4 @@
-function ProfileCard(props) {
+function ProfileCard({ student }) {
 
     const socialLinks = [
         {
@@ -19,17 +19,17 @@ function ProfileCard(props) {
         <div className="bg-white rounded-2xl shadow-lg p-6 text-center w-80">
 
             <img
-                src={props.image}
-                alt={props.name}
+                src={student.Image}
+                alt={student.name}
                 className="w-28 h-28 rounded-full mx-auto object-cover"
             />
 
             <h2 className="text-2xl font-bold mt-4 text-gray-800">
-                {props.name}
+                {student.name}
             </h2>
 
             <p className="text-gray-500 mt-2">
-                {props.bio}
+                {student.bio}
             </p>
 
             <div className="flex justify-center gap-5 mt-5">

@@ -12,9 +12,7 @@ function App() {
     <div className="min-h-screen bg-gray-100 flex items-center justify-center">
 
       <ProfileCard
-        name={student.name}
-        bio={student.bio}
-        image={student.Image}
+        student={student}
       />
 
     </div>
